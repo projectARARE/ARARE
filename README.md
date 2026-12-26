@@ -74,9 +74,12 @@ npm run dev      # Vite dev server on http://localhost:5173 (proxies /api to :80
 
 **Run the tests:**
 ```bash
-mvn test                 # backend (H2 + Flyway)
+mvn test                       # backend: 35 classes / 241 tests (H2 + Flyway)
 cd frontend && npm run build   # frontend type-check + production build
 ```
+For the full reviewer-facing test inventory, E2E harness instructions, and
+controlled disruption-benchmark reproduction steps, see
+[`docs/TESTING.md`](docs/TESTING.md).
 
 ---
 
@@ -102,13 +105,13 @@ Start here, then follow the links for depth.
 | JPA domain model & enums | [docs/DOMAIN_MODEL.md](docs/DOMAIN_MODEL.md) |
 | Cross-institute / import edge cases | [docs/EDGE_CASES.md](docs/EDGE_CASES.md) |
 | Full REST API reference | [docs/API.md](docs/API.md) |
-| Developer setup & testing | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) |
+| Developer setup & raw commands | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) |
+| Test inventory, E2E checks, benchmark reproduction | [docs/TESTING.md](docs/TESTING.md) |
 | Production / local deployment | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
 | Constraint solver | [docs/algorithms/SCHEDULING_SOLVER.md](docs/algorithms/SCHEDULING_SOLVER.md) |
 | Disruption impact analysis | [docs/algorithms/IMPACT_ANALYSIS.md](docs/algorithms/IMPACT_ANALYSIS.md) |
 | Pre-allocations | [docs/algorithms/PREALLOCATION.md](docs/algorithms/PREALLOCATION.md) |
-| Pre-solve feasibility check | [docs/algorithms/FEASIBILITY_CHECK.md](docs/algorithms/FEASIBILITY_CHECK.md) |
-| Solve-time recommendation | [docs/algorithms/FEASIBILITY_CHECK.md](docs/algorithms/FEASIBILITY_CHECK.md) §9 |
+| Pre-solve feasibility check & solve-time recommendation | [docs/algorithms/FEASIBILITY_CHECK.md](docs/algorithms/FEASIBILITY_CHECK.md) (§9 covers solve-time recommendation) |
 | CSV / relational import | [docs/algorithms/DATA_IMPORT.md](docs/algorithms/DATA_IMPORT.md) |
 | Excel / PDF export | [docs/algorithms/EXPORT.md](docs/algorithms/EXPORT.md) |
 | Cascade deletion | [docs/algorithms/CASCADE_DELETION.md](docs/algorithms/CASCADE_DELETION.md) |

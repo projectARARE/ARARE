@@ -22,13 +22,14 @@ trusted network.
 ### Build & test
 ```bash
 # From repo root
-mvn clean install          # compile + package
+mvn clean install          # compile, test, and package
 mvn test                   # run backend tests (uses H2 + Flyway)
 ```
 
 Tests use an in-memory **H2** database (`com.h2database:h2`, `test` scope) with
-the same Flyway migrations, so no Postgres is needed to run `mvn test`. Key test
-classes live under `src/test/java/com/arare/`, including:
+the same Flyway migrations, so no Postgres is needed to run `mvn test`. The
+recorded suite is **35 test classes / 241 tests**. Key test classes live under
+`src/test/java/com/arare/`, including:
 
 - `features/solver/*Test` — constraint provider, session generation, solution persistence, integration generate
 - `features/schedule/ScheduleServiceImplTest`, `ExcelExportServiceTest`, `PdfExportServiceTest`
@@ -37,6 +38,10 @@ classes live under `src/test/java/com/arare/`, including:
 - `features/impact/*Test` — disruption dependency graph + impact analysis
 - `features/cascadedeletion/CascadeDeletionServiceTest`
 - `exception/GlobalExceptionHandlerTest`
+
+See [`TESTING.md`](TESTING.md) for the complete per-class test inventory, the
+end-to-end university harness, and the controlled disruption-repair benchmark
+reproduction procedure.
 
 ### Run (requires PostgreSQL)
 ```bash
@@ -102,8 +107,7 @@ Copy to `.env` and adjust if the backend runs elsewhere.
 
 ### Build & type-check
 ```bash
-npm run build         # tsc && vite build
-npm run build          # tsc + vite build (no frontend test runner is configured)
+npm run build         # tsc + vite build (no frontend test runner is configured)
 npx tsc --noEmit      # type-check without emitting
 ```
 
