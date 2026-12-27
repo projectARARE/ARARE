@@ -62,7 +62,7 @@ class DisruptionServiceImplTest {
         when(sessionRepo.findByScheduleId(1L)).thenReturn(List.of());
         when(graphBuilder.build(any())).thenReturn(new DependencyGraph());
         when(impactAnalyzer.analyze(any(), any(), any())).thenReturn(Set.of(10L, 11L));
-        when(solveJobService.submitPartialResolve(eq(1L), anyList(), any())).thenReturn(job());
+        when(solveJobService.submitPartialResolve(eq(1L), anyList(), any(), any())).thenReturn(job());
 
         DisruptionRequest request = new DisruptionRequest(
             DisruptionType.SPECIAL_EVENT, null, LocalDate.of(2026, 8, 10), "Assembly");
@@ -71,7 +71,7 @@ class DisruptionServiceImplTest {
 
         assertEquals(1L, response.scheduleId());
         verify(solveJobService).submitPartialResolve(eq(1L),
-            argThat(ids -> new HashSet<>(ids).equals(Set.of(10L, 11L))), any());
+            argThat(ids -> new HashSet<>(ids).equals(Set.of(10L, 11L))), any(), any());
         verify(solveJobService, never()).completedNoop(any());
     }
 
@@ -92,7 +92,44 @@ class DisruptionServiceImplTest {
 
         assertEquals(1L, response.scheduleId());
         verify(solveJobService).completedNoop(1L);
-        verify(solveJobService, never()).submitPartialResolve(any(), anyList(), any());
+        verify(solveJobService, never()).submitPartialResolve(any(), anyList(), any(), any());
+    }
+
+    @Test
+    void applyDisruption_fullScope_unlocksEverySessionAndPassesBudget() {
+        Schedule schedule = new Schedule();
+        schedule.setId(1L);
+        when(scheduleRepo.findById(1L)).thenReturn(Optional.of(schedule));
+        com.arare.features.classsession.ClassSession first =
+            com.arare.features.classsession.ClassSession.builder().build();
+        first.setId(20L);
+        com.arare.features.classsession.ClassSession second =
+            com.arare.features.classsession.ClassSession.builder().build();
+        second.setId(21L);
+        when(sessionRepo.findByScheduleId(1L)).thenReturn(List.of(first, second));
+        when(graphBuilder.build(any())).thenReturn(new DependencyGraph());
+        when(impactAnalyzer.analyze(any(), any(), any())).thenReturn(Set.of(20L));
+        when(solveJobService.submitPartialResolve(eq(1L), anyList(), any(), any())).thenReturn(job());
+
+        DisruptionRequest request = new DisruptionRequest(
+            DisruptionType.SPECIAL_EVENT, null, LocalDate.of(2026, 8, 10), "Assembly");
+
+        service.applyDisruption(1L, request, RepairScope.FULL, 120);
+
+        verify(solveJobService).submitPartialResolve(eq(1L),
+            argThat(ids -> new HashSet<>(ids).equals(Set.of(20L, 21L))), any(), eq(120));
+    }
+
+    @Test
+    void applyDisruption_rejectsOutOfRangeSolvingBudget() {
+        Schedule schedule = new Schedule();
+        schedule.setId(1L);
+        when(scheduleRepo.findById(1L)).thenReturn(Optional.of(schedule));
+        DisruptionRequest request = new DisruptionRequest(
+            DisruptionType.SPECIAL_EVENT, null, LocalDate.of(2026, 8, 10), "Assembly");
+
+        assertThrows(IllegalArgumentException.class,
+            () -> service.applyDisruption(1L, request, RepairScope.FULL, 10));
     }
 
     @Test
@@ -165,7 +202,7 @@ class DisruptionServiceImplTest {
         assertEquals(1L, response.scheduleId());
         verify(sessionRepo).clearTimeslotForSession(99L);
         verify(solveJobService).completedNoop(1L);
-        verify(solveJobService, never()).submitPartialResolve(any(), anyList(), any());
+        verify(solveJobService, never()).submitPartialResolve(any(), anyList(), any(), any());
     }
 
     @Test

@@ -18,6 +18,7 @@ Usage:
 """
 
 import argparse
+import datetime
 import json
 import os
 import shutil
@@ -117,6 +118,25 @@ def conflicts(session_map):
     return counts
 
 
+def disruption_satisfied(request, after):
+    kind = request["type"]
+    if kind == "TIMESLOT_BLOCKED":
+        return all(s.get("timeslotId") != request["affectedEntityId"] for s in after.values())
+    if kind == "SESSION_CANCELLED":
+        s = after.get(int(request["affectedEntityId"]))
+        return s is not None and s.get("timeslotId") is None
+    day = datetime.date.fromisoformat(request["date"]).strftime("%A").upper()
+    if kind == "TEACHER_UNAVAILABLE":
+        return all(s.get("day") != day or s.get("teacherId") != request["affectedEntityId"]
+                   for s in after.values())
+    if kind == "ROOM_UNAVAILABLE":
+        return all(s.get("day") != day or s.get("roomId") != request["affectedEntityId"]
+                   for s in after.values())
+    if kind == "SPECIAL_EVENT":
+        return all(s.get("day") != day for s in after.values())
+    return None
+
+
 def diff(before, after, impacted_ids):
     impacted = set(impacted_ids)
     changed = {"total": 0, "teacher": 0, "room": 0, "timeslot": 0}
@@ -159,6 +179,10 @@ def main():
     ap.add_argument("--timeout", type=int, default=240)
     ap.add_argument("--cancel-session", type=int, default=None)
     ap.add_argument("--no-restore", action="store_true")
+    ap.add_argument("--repair-scope", choices=("IMPACTED", "FULL"), default="IMPACTED",
+                    help="Impacted sessions only, or full-schedule escalation")
+    ap.add_argument("--solve-seconds", type=int, default=None,
+                    help="Optional solve budget override (30..18000)")
     args = ap.parse_args()
 
     base = args.base
@@ -167,7 +191,11 @@ def main():
     baseline_ids = {int(k): v for k, v in raw_baseline.items()}
     cancel_id = args.cancel_session or min(baseline_ids)
     metrics = {"scheduleId": sid, "timestamp": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
-               "sessionCount": len(baseline_ids), "trials": []}
+               "sessionCount": len(baseline_ids), "repairScope": args.repair_scope,
+               "solveSeconds": args.solve_seconds, "trials": []}
+    apply_path = f"/schedules/{sid}/disruption/apply?scope={args.repair_scope}"
+    if args.solve_seconds is not None:
+        apply_path += f"&solvingTimeSeconds={args.solve_seconds}"
 
     sched = get(base, f"/schedules/{sid}")
     baseline_score = sched.get("score")
@@ -213,20 +241,19 @@ def main():
             "impactedCount": len(impacted_ids),
             "impactedIds": impacted_ids,
         }
+        t1 = time.perf_counter()
+        submitted = post(base, apply_path, json=sc["request"])
         if sc["request"]["type"] == "SESSION_CANCELLED":
-            t1 = time.perf_counter()
-            res = post(base, f"/schedules/{sid}/disruption/apply", json=sc["request"])
             trial["submitMs"] = round((time.perf_counter() - t1) * 1000, 1)
-            trial["job"] = res
+            trial["job"] = submitted
             time.sleep(0.5)
         else:
-            t1 = time.perf_counter()
-            submitted = post(base, f"/schedules/{sid}/disruption/apply", json=sc["request"])
             job = poll_job(submitted["id"], base, args.timeout)
             trial["submitMs"] = round((time.perf_counter() - t1) * 1000, 1)
             trial["job"] = job
         after = snapshot(sid, base)
         trial.update(diff(before, after, impacted_ids))
+        trial["disruptionSatisfied"] = disruption_satisfied(sc["request"], after)
         sched_after = get(base, f"/schedules/{sid}")
         trial["scheduleAfter"] = {"status": sched_after.get("status"),
                                   "score": sched_after.get("score")}
@@ -241,6 +268,7 @@ def main():
               f"TS={trial['changed']['timeslot']}) "
               f"nonImpactedChanged={trial['nonImpactedChanged']} "
               f"conflicts={trial['conflictsAfter']} "
+              f"satisfied={trial['disruptionSatisfied']} "
               f"score={(trial['job'].get('bestScore') or trial['job'].get('score'))} "
               f"elapsed={trial['job'].get('elapsedMillis')}ms preview={preview_ms}ms",
               flush=True)

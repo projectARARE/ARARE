@@ -1,0 +1,102 @@
+{
+  "source": "https://opthub.uniud.it/problems/timetabling/edutt/ctt/cb-ctt-ud2",
+  "retrieved": "2026-12-27",
+  "files": [
+    {
+      "instance": "comp01",
+      "solution_id": "comp01-schaerf_uniud_it_0.sol",
+      "contributors": "Andrea Schaerf",
+      "objective_value": 5.0,
+      "created_at": "2021-12-07T13:29:28+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/comp01/comp01-schaerf_uniud_it_0.sol",
+      "sha256": "364f86c0db5065b68ff4e1f70d01456a45df0ce10f174fa7dc9d669e172f4ad2",
+      "computed_sha256": "364f86c0db5065b68ff4e1f70d01456a45df0ce10f174fa7dc9d669e172f4ad2",
+      "bytes": 2140,
+      "verified": true
+    },
+    {
+      "instance": "comp18",
+      "solution_id": "comp18-alexander_kiefer_univie_ac_at_0.sol",
+      "contributors": "Alexander Kiefer",
+      "objective_value": 61.0,
+      "created_at": "2021-12-07T15:59:40+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/comp18/comp18-alexander_kiefer_univie_ac_at_0.sol",
+      "sha256": "a555d83b8dc05bb36e443a3f1e62ae77ce38f2ee21971198bb726810e396c048",
+      "computed_sha256": "a555d83b8dc05bb36e443a3f1e62ae77ce38f2ee21971198bb726810e396c048",
+      "bytes": 3347,
+      "verified": true
+    },
+    {
+      "instance": "comp05",
+      "solution_id": "comp05_melhorado_luciano_almeida.sol",
+      "contributors": "Luciano Rigolin de Almeida",
+      "objective_value": 283.0,
+      "created_at": "2022-07-19T10:15:41+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/comp05/comp05_melhorado_luciano_almeida.sol",
+      "sha256": "2f3d7405aa4fcbca97feb23827324b9e04f7fc8c045f793b744b25962230c08e",
+      "computed_sha256": "2f3d7405aa4fcbca97feb23827324b9e04f7fc8c045f793b744b25962230c08e",
+      "bytes": 2683,
+      "verified": true
+    },
+    {
+      "instance": "Udine4",
+      "solution_id": "Udine4-schaerf_uniud_it_0.sol",
+      "contributors": "Andrea Schaerf",
+      "objective_value": 64.0,
+      "created_at": "2021-12-07T13:29:09+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/Udine4/Udine4-schaerf_uniud_it_0.sol",
+      "sha256": "1f83a71fd8f06d391f3d52b94dcc761238ecb452622f8aa3da3d4d7abc0d9ba6",
+      "computed_sha256": "1f83a71fd8f06d391f3d52b94dcc761238ecb452622f8aa3da3d4d7abc0d9ba6",
+      "bytes": 2617,
+      "verified": true
+    },
+    {
+      "instance": "EA12",
+      "solution_id": "EA12-schaerf_uniud_it_0.sol",
+      "contributors": "Andrea Schaerf",
+      "objective_value": 4.0,
+      "created_at": "2021-12-07T13:28:59+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/EA12/EA12-schaerf_uniud_it_0.sol",
+      "sha256": "04b9a8570acc24b5c6c0610bcf63eb5c6edbf2f02abe3d8fed08d79abf135b0e",
+      "computed_sha256": "04b9a8570acc24b5c6c0610bcf63eb5c6edbf2f02abe3d8fed08d79abf135b0e",
+      "bytes": 2463,
+      "verified": true
+    },
+    {
+      "instance": "test1",
+      "solution_id": "test1-lu_info_univ-angers_fr_0.sol",
+      "contributors": "lu and hao",
+      "objective_value": 224.0,
+      "created_at": "2021-12-07T13:36:26+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/test1/test1-lu_info_univ-angers_fr_0.sol",
+      "sha256": "c78773463c55c34032a21ea4a393b83a1d046944d4885039cfb1acd47a9f3f98",
+      "computed_sha256": "c78773463c55c34032a21ea4a393b83a1d046944d4885039cfb1acd47a9f3f98",
+      "bytes": 3427,
+      "verified": true
+    },
+    {
+      "instance": "test2",
+      "solution_id": "test2-schaerf_uniud_it_1.sol",
+      "contributors": "Andrea Schaerf",
+      "objective_value": 16.0,
+      "created_at": "2021-12-07T13:36:33+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/test2/test2-schaerf_uniud_it_1.sol",
+      "sha256": "fa301e49cfe2003fc887fa95ff21acc86e0afa94a01f3832d49a11ae3f275e56",
+      "computed_sha256": "fa301e49cfe2003fc887fa95ff21acc86e0afa94a01f3832d49a11ae3f275e56",
+      "bytes": 3327,
+      "verified": true
+    },
+    {
+      "instance": "comp03",
+      "solution_id": "comp03-alexander_kiefer_univie_ac_at_0.sol",
+      "contributors": "Alexander Kiefer",
+      "objective_value": 64.0,
+      "created_at": "2021-12-07T13:30:25+00:00",
+      "url": "https://opthubstorage.blob.core.windows.net/opthub-data/timetabling/edutt/ctt/cb-ctt-ud2/solutions/comp03/comp03-alexander_kiefer_univie_ac_at_0.sol",
+      "sha256": "263aa9188e8bc8735efdbbf56483e2bcebbe16936d8cda813a5b8e16b48e66b1",
+      "computed_sha256": "263aa9188e8bc8735efdbbf56483e2bcebbe16936d8cda813a5b8e16b48e66b1",
+      "bytes": 4196,
+      "verified": true
+    }
+  ]
+}

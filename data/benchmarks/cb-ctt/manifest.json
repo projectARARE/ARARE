@@ -1,0 +1,788 @@
+{
+  "repository": "https://github.com/iolab-uniud/cb-ctt",
+  "commit": "9cb3eb63040241fd1954ba49abcaba64461702f6",
+  "retrieved": "2026-12-26",
+  "license": "CC BY 4.0 (repository LICENSE.txt)",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/LICENSE.txt",
+      "bytes": 1359,
+      "sha256": "cc84d5f91823b3a78a4caef03f99052e30455aa88a4554408c2c84e38af34e3d",
+      "git_blob_sha1": "6703f248285bbacae614a29b31a15b35924492a3",
+      "tree_sha": "6703f248285bbacae614a29b31a15b35924492a3",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/README.md",
+      "bytes": 7496,
+      "sha256": "82148fe42e7a9e1744b4d702d80815ec9d300e8ea0f2f614c0490bc4ef08d1f1",
+      "git_blob_sha1": "d2dc4560d89f5adcd9943bf43ce6f1301c137066",
+      "tree_sha": "d2dc4560d89f5adcd9943bf43ce6f1301c137066",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS1.ectt",
+      "bytes": 189005,
+      "sha256": "0aa3f987efbb6d60520e3e73b576ba171c764a7be6a037257e181082a5736528",
+      "git_blob_sha1": "fe1e6dd2f387cf74dd0851e942c38ea2cb6cd7d6",
+      "tree_sha": "fe1e6dd2f387cf74dd0851e942c38ea2cb6cd7d6",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS2.ectt",
+      "bytes": 49926,
+      "sha256": "e3829e3bad55759be532914d69ed12cd80beaefafc9d0ce3bd79356fca45be4b",
+      "git_blob_sha1": "cf213dc8fdec7bc61b3faaf328c28ad005819ea9",
+      "tree_sha": "cf213dc8fdec7bc61b3faaf328c28ad005819ea9",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS3.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS3.ectt",
+      "bytes": 15614,
+      "sha256": "f288d12d9bc50bf22ca86e880f8542b634a8b9469534021dc73d64939fa0e0b5",
+      "git_blob_sha1": "6d9ec101f3f4d01fbbdd2e931b53c6d6a2fe794c",
+      "tree_sha": "6d9ec101f3f4d01fbbdd2e931b53c6d6a2fe794c",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS4.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS4.ectt",
+      "bytes": 41102,
+      "sha256": "b3ffcdb36b955fc5f069bb48c6dc6ec04145eed56cbc2e17c6d5d472cbb3521e",
+      "git_blob_sha1": "1562cdfc05c7f039dcab635c6f62db4c47fd554c",
+      "tree_sha": "1562cdfc05c7f039dcab635c6f62db4c47fd554c",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS5.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS5.ectt",
+      "bytes": 46852,
+      "sha256": "601f0eedd24db64b8cfb7decb3e02cdc16cf8b30ab90acbc6daec8f3da91b009",
+      "git_blob_sha1": "aeb01f86097cf2d632a09dce550e8522579a0544",
+      "tree_sha": "aeb01f86097cf2d632a09dce550e8522579a0544",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS6.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS6.ectt",
+      "bytes": 13280,
+      "sha256": "5985c78aafc5c20c42bbfbc1aae182b4ade31aafdbae3e537427b3a77df9c3df",
+      "git_blob_sha1": "5ecae7ae8336b07a48fac6af1d69e54e94e8a11b",
+      "tree_sha": "5ecae7ae8336b07a48fac6af1d69e54e94e8a11b",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/DDS/DDS7.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/DDS/DDS7.ectt",
+      "bytes": 8773,
+      "sha256": "d238c30c2ccca35ce0f079c9b99fa5d3aab99293bff492d748d6d1d458b4d466",
+      "git_blob_sha1": "f226a4a656900a6a0ac967f943fc6632f37328ae",
+      "tree_sha": "f226a4a656900a6a0ac967f943fc6632f37328ae",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA01.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA01.ectt",
+      "bytes": 4909,
+      "sha256": "d6d73199832eedd28f33cabcbefdcdd7b889f4c3458506cdfd2a83869d9d3975",
+      "git_blob_sha1": "43247bd4bc121cd9f328eb2c3b664910831d3b29",
+      "tree_sha": "43247bd4bc121cd9f328eb2c3b664910831d3b29",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA02.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA02.ectt",
+      "bytes": 13462,
+      "sha256": "3cb391a59e6732c49753e7fb2fd288735d21c7ad35adf28b5c99b0d077927e97",
+      "git_blob_sha1": "876e1b3c5c84c0aea25a35a1bea72ca16954513f",
+      "tree_sha": "876e1b3c5c84c0aea25a35a1bea72ca16954513f",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA03.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA03.ectt",
+      "bytes": 46919,
+      "sha256": "6925d7457ac2cf1d18de3fe5dc2c5fffddbec58138b211f17184ef0a87964d6f",
+      "git_blob_sha1": "9667aaf08078eec805426a2a02bac12b941fecd4",
+      "tree_sha": "9667aaf08078eec805426a2a02bac12b941fecd4",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA04.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA04.ectt",
+      "bytes": 4214,
+      "sha256": "1edb99cba0d91f3d7712c1b53ea0dae137f4b4bf6b800f941c4233cf8b70fc53",
+      "git_blob_sha1": "d4e9e1a964a30c4d899daee7e948ec15b421f196",
+      "tree_sha": "d4e9e1a964a30c4d899daee7e948ec15b421f196",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA05.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA05.ectt",
+      "bytes": 21723,
+      "sha256": "93a855d518f9c98dd38beeb500d77f19e0bfab5517742f1024b2390cac0ff56c",
+      "git_blob_sha1": "69d0066d2f69553af82e8a05a725129d5fc11227",
+      "tree_sha": "69d0066d2f69553af82e8a05a725129d5fc11227",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA06.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA06.ectt",
+      "bytes": 9831,
+      "sha256": "d0790c5c8750bb5f522f12ec1ca1b89d6ef7cc43e330a174966885954236ef67",
+      "git_blob_sha1": "eb3b44756d51a616bbd6e3197157be81b1392dbd",
+      "tree_sha": "eb3b44756d51a616bbd6e3197157be81b1392dbd",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA07.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA07.ectt",
+      "bytes": 27579,
+      "sha256": "033855e1fe7193b56d4e28e2758ea333e7ec10a46a6072def8a44b715a4edefb",
+      "git_blob_sha1": "cb18f15e8e29b1988ea2a7489f1b4ebae9faecc0",
+      "tree_sha": "cb18f15e8e29b1988ea2a7489f1b4ebae9faecc0",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA08.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA08.ectt",
+      "bytes": 4619,
+      "sha256": "22be8e9885579869c47a4f60d19e3349ccfd72d8122abfa6dcfccd07ebfb8a56",
+      "git_blob_sha1": "c9e901b97e7ef1bb9b5f5832a1615e341e960d96",
+      "tree_sha": "c9e901b97e7ef1bb9b5f5832a1615e341e960d96",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA09.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA09.ectt",
+      "bytes": 24341,
+      "sha256": "41d04f22e1fe5c025687e6730a279afe4b4fd414dd417629644916dd4d9dc9a5",
+      "git_blob_sha1": "6da7c677046dfe9f93cc7f4b03501c8dca987b33",
+      "tree_sha": "6da7c677046dfe9f93cc7f4b03501c8dca987b33",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA10.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA10.ectt",
+      "bytes": 15523,
+      "sha256": "06ce52bd1cc6f0ee6530659179dd6d6b8af735df7f50bf3e23eff6e86e727fb0",
+      "git_blob_sha1": "bb097278d286469234707eb17181464fa1ea923d",
+      "tree_sha": "bb097278d286469234707eb17181464fa1ea923d",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA11.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA11.ectt",
+      "bytes": 10774,
+      "sha256": "c338bb5e9b5c42ac12ecce0af23023eb5b0f78b0dd30a597774cacce281ecf1f",
+      "git_blob_sha1": "309e2df1c4ab999193e7a99212344b1d942276b3",
+      "tree_sha": "309e2df1c4ab999193e7a99212344b1d942276b3",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA12.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA12.ectt",
+      "bytes": 10043,
+      "sha256": "f2a50e197de02a48d17fcab66b3b30a8143ecad43e6775228a6401d114eefe05",
+      "git_blob_sha1": "dfb1511f50f4d8ac76bf07b3a41561fd5f60826b",
+      "tree_sha": "dfb1511f50f4d8ac76bf07b3a41561fd5f60826b",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA13.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA13.ectt",
+      "bytes": 7132,
+      "sha256": "8d4c245c6de813922b595d37d9264fb117d8b6f7e976141340a46c23a393bb25",
+      "git_blob_sha1": "fe8d948a751af6a0da2ad0c0c0e56b608a86a6ae",
+      "tree_sha": "fe8d948a751af6a0da2ad0c0c0e56b608a86a6ae",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA14.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA14.ectt",
+      "bytes": 26477,
+      "sha256": "9aa3dc1655295f0792f1ec2c9fc937c873f5395e61992410db882ad3bc4d2547",
+      "git_blob_sha1": "8b8ff609225ffadd3c9d264ef0c64d3c27c1928b",
+      "tree_sha": "8b8ff609225ffadd3c9d264ef0c64d3c27c1928b",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA15.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA15.ectt",
+      "bytes": 23004,
+      "sha256": "7285b3cd0ddbcff0deb096ba06a3f3d02617f16eeb190d52dd70a4680715f36f",
+      "git_blob_sha1": "e42db17b152bcea9c799f91c8d1533c293e8fc29",
+      "tree_sha": "e42db17b152bcea9c799f91c8d1533c293e8fc29",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA16.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA16.ectt",
+      "bytes": 2461,
+      "sha256": "4332db910ac3b38656e97bfe635669dc5f9c804a0deebf8a954475e509b62f7c",
+      "git_blob_sha1": "2fe8fe0f1643cc98850777b0f8ca4f412c82d447",
+      "tree_sha": "2fe8fe0f1643cc98850777b0f8ca4f412c82d447",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA17.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA17.ectt",
+      "bytes": 6232,
+      "sha256": "eb31d95a6ec4679c6c9023818ed977c21c98c055b7a5f4903a0cb1fd3e2b32eb",
+      "git_blob_sha1": "d1162919062b1278780b278b0ac0f5cb3758d0b1",
+      "tree_sha": "d1162919062b1278780b278b0ac0f5cb3758d0b1",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA18.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA18.ectt",
+      "bytes": 111198,
+      "sha256": "fbc8a7be85bf23a517abc64be7463faeffcc3c767b1b601d3db6ead6476e6661",
+      "git_blob_sha1": "4bd8c972439136fa8cbbafc5f4620bb7a9833a7e",
+      "tree_sha": "4bd8c972439136fa8cbbafc5f4620bb7a9833a7e",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA19.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA19.ectt",
+      "bytes": 11611,
+      "sha256": "3bb70b89768a653647ac2a9330aeb7ab21ba21c2d6a8a573d84aff50d875fddb",
+      "git_blob_sha1": "60bcbdcb3b8ab1fb3dde1a9e1cb683f5f3532bc1",
+      "tree_sha": "60bcbdcb3b8ab1fb3dde1a9e1cb683f5f3532bc1",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA20.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA20.ectt",
+      "bytes": 5749,
+      "sha256": "3054be3fb560d790344747c8be6a6893894cb70e077893ae66013dbe4802c623",
+      "git_blob_sha1": "bd4df7cdbb9e9aa3e4ce5007ef4005a3e1e1055f",
+      "tree_sha": "bd4df7cdbb9e9aa3e4ce5007ef4005a3e1e1055f",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA21.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA21.ectt",
+      "bytes": 3518,
+      "sha256": "fc4255017062b1a2877aea3caac381c74f0f996fb3a9fb3ae5d77bec7aa8ad46",
+      "git_blob_sha1": "f8803cbb4c3f331254c7f5453db49411a1e23376",
+      "tree_sha": "f8803cbb4c3f331254c7f5453db49411a1e23376",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA22.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA22.ectt",
+      "bytes": 89340,
+      "sha256": "c81f9d6c6cc0070047213fdd0ff32c6e9e509fa13ac6be03953c170aa31d3eb9",
+      "git_blob_sha1": "2ac8db4ee2ff7c73306ed5270bfd97f4cbc740b2",
+      "tree_sha": "2ac8db4ee2ff7c73306ed5270bfd97f4cbc740b2",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/EasyAcademy/EA23.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/EasyAcademy/EA23.ectt",
+      "bytes": 3203,
+      "sha256": "55f6a794718797af2278d8e3cbc65d906837693a511edd58600598b3f6eff26c",
+      "git_blob_sha1": "2ce2e00fd91f2b9ded53f09cb9a6fabefb79661a",
+      "tree_sha": "2ce2e00fd91f2b9ded53f09cb9a6fabefb79661a",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2011_2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2011_2.ectt",
+      "bytes": 2061309,
+      "sha256": "c5345d8c635ddec50c2cc8807b29150d15433986157ece665593612d05bdb006",
+      "git_blob_sha1": "fb1a3cb917dea546b43ade0195e40f50eefa3cec",
+      "tree_sha": "fb1a3cb917dea546b43ade0195e40f50eefa3cec",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2012_1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2012_1.ectt",
+      "bytes": 1203785,
+      "sha256": "78cadd9a0d52a353bf44fd561d5c218a126be0531533ef3c020f91c419d44525",
+      "git_blob_sha1": "4efc392aa5ad107d812ffa09ac04d42a0931ebcb",
+      "tree_sha": "4efc392aa5ad107d812ffa09ac04d42a0931ebcb",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2012_2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2012_2.ectt",
+      "bytes": 1671080,
+      "sha256": "a5d35192086a686bd87a73a2b4e1caa779f394f70eb62faff817a03540c61694",
+      "git_blob_sha1": "61b5aad5716220ec148318a05385c8dd51593be8",
+      "tree_sha": "61b5aad5716220ec148318a05385c8dd51593be8",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2013_1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2013_1.ectt",
+      "bytes": 1530124,
+      "sha256": "e7a9d695decc26318fcdc1afadc9b411578b908326261f9e0a925ac89d16df18",
+      "git_blob_sha1": "96c9db9ed4100b29877d46c07dbcf02eff51bf3f",
+      "tree_sha": "96c9db9ed4100b29877d46c07dbcf02eff51bf3f",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2013_2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2013_2.ectt",
+      "bytes": 1465864,
+      "sha256": "9fdaf0724d20bb73a8d3b677a1e2c1f192847dc16801e8823d6d5384d31d3953",
+      "git_blob_sha1": "613c53f67576d106b6f1abaaa7cac67099732373",
+      "tree_sha": "613c53f67576d106b6f1abaaa7cac67099732373",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Erlangen/erlangen2014_1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Erlangen/erlangen2014_1.ectt",
+      "bytes": 1489458,
+      "sha256": "27e2e204dc892623a26af813b28edc73e4ff86ac1fa9e4c55ea414bc677712ae",
+      "git_blob_sha1": "00e9e704a6754b7d9846586f5f76b38fe402a45d",
+      "tree_sha": "00e9e704a6754b7d9846586f5f76b38fe402a45d",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FCEA-DA-AS2017.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FCEA-DA-AS2017.ectt",
+      "bytes": 40686,
+      "sha256": "ab9afe6a7789dcbacd11c60b209f5983a879ecb2e149d68d7131ede6980f4473",
+      "git_blob_sha1": "6354f772a04b6bd88373dcf2792dd928c67563b1",
+      "tree_sha": "6354f772a04b6bd88373dcf2792dd928c67563b1",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FCEA-DA-SS2018.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FCEA-DA-SS2018.ectt",
+      "bytes": 35369,
+      "sha256": "179ca2168c7cf063a835e3268f74d0a02e7e9c22750db7748fdf288896a523f5",
+      "git_blob_sha1": "b28bb95744b160bb5a0c0d4ed0bf1c48c768c2ad",
+      "tree_sha": "b28bb95744b160bb5a0c0d4ed0bf1c48c768c2ad",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FCEA-DCE-AS2017.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FCEA-DCE-AS2017.ectt",
+      "bytes": 99414,
+      "sha256": "9b540b811dba29577dc6d8988facbd6291246b40ce383965486ed3db6e6771bf",
+      "git_blob_sha1": "7f157fbe5acc51ab7f64a1843a09b4d53879e9a9",
+      "tree_sha": "7f157fbe5acc51ab7f64a1843a09b4d53879e9a9",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FCEA-DCE-SS2018.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FCEA-DCE-SS2018.ectt",
+      "bytes": 68093,
+      "sha256": "c7f34825975c78ad3963838615d9631d2e4084f6d932ade4d1e2706d278a5886",
+      "git_blob_sha1": "2b266aeda9cb294cc8c07cfa0b0819197195178c",
+      "tree_sha": "2b266aeda9cb294cc8c07cfa0b0819197195178c",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FECE-AS2018.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FECE-AS2018.ectt",
+      "bytes": 139265,
+      "sha256": "1b123170377a0b24411bc31b15dc29503110c47dbb1d4e2c420deaec0d80f637",
+      "git_blob_sha1": "b578c0df4a2459de91f8a8d7f0becd501c0d37f6",
+      "tree_sha": "b578c0df4a2459de91f8a8d7f0becd501c0d37f6",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FECE-SS2018.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FECE-SS2018.ectt",
+      "bytes": 104138,
+      "sha256": "34f1f0250b5107feb8182aad33d2865c26703633a393fd10f78e4bb356cdfab0",
+      "git_blob_sha1": "5cb73a09a4c4b544cd84509fea12696e225c8a29",
+      "tree_sha": "5cb73a09a4c4b544cd84509fea12696e225c8a29",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FME-AS2017.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FME-AS2017.ectt",
+      "bytes": 87374,
+      "sha256": "4557b50dd00523024d63c20183d365c2022169e419ac20c3861379070d12be1d",
+      "git_blob_sha1": "66564fa642852a9dbd4e1dfc20cc563bb9f7a767",
+      "tree_sha": "66564fa642852a9dbd4e1dfc20cc563bb9f7a767",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Prishtina/UP-FME-SS2018.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Prishtina/UP-FME-SS2018.ectt",
+      "bytes": 132961,
+      "sha256": "8cd5153a05976a1db76612ebb396dcb56a3b74ada09e59a93897e9fdab65cbc7",
+      "git_blob_sha1": "47feea6806b1bae478d2c7ffdb35ce0cb975edcf",
+      "tree_sha": "47feea6806b1bae478d2c7ffdb35ce0cb975edcf",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine1.ectt",
+      "bytes": 19399,
+      "sha256": "fdeaba7c2627968cc8e2981ea5a7467021a3d35bed5a7dfc1638953d37879b28",
+      "git_blob_sha1": "54591acad1cd89be4698f3bc7e438273e5121ae7",
+      "tree_sha": "54591acad1cd89be4698f3bc7e438273e5121ae7",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine2.ectt",
+      "bytes": 19896,
+      "sha256": "0389d0433aed9c9ac55a28b42a38528133507e7718d7e522f4f23504e5bc0a09",
+      "git_blob_sha1": "9c79111660a1bbea46c9f5219c3b2f899ea4fe57",
+      "tree_sha": "9c79111660a1bbea46c9f5219c3b2f899ea4fe57",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine3.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine3.ectt",
+      "bytes": 10872,
+      "sha256": "bf952e4c101842dd68fdaa83fd735382493d5e687f8079f386f48c2ab8e6cc8e",
+      "git_blob_sha1": "178fd10edd7dee2cd96f861dd01eb51b3c437311",
+      "tree_sha": "178fd10edd7dee2cd96f861dd01eb51b3c437311",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine4.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine4.ectt",
+      "bytes": 8835,
+      "sha256": "49d61e11ba29ee2852299a905d35c2778b8765e2e75231e5a57aa1607296206f",
+      "git_blob_sha1": "1b6ec067da71880fdda3f83d2fc7076f6d15e23f",
+      "tree_sha": "1b6ec067da71880fdda3f83d2fc7076f6d15e23f",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine5.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine5.ectt",
+      "bytes": 12057,
+      "sha256": "1cf7c1ed459c89d89a68569a33e71410723b08c9b6cd89a2c37166ad4ce79b61",
+      "git_blob_sha1": "1371f3b39b2a133c12cb54a448401036206b8470",
+      "tree_sha": "1371f3b39b2a133c12cb54a448401036206b8470",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine6.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine6.ectt",
+      "bytes": 15206,
+      "sha256": "3c6ec296fb87459defbaba4827395a2b01324cc427cf18421ba2e4105a6912e6",
+      "git_blob_sha1": "c266d600f863cc71975dbd78597ae91d33e24e4c",
+      "tree_sha": "c266d600f863cc71975dbd78597ae91d33e24e4c",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine7.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine7.ectt",
+      "bytes": 15234,
+      "sha256": "7f43aa78c90a96c43b663346d937e6ccb92a2442e55d169255357596202034d4",
+      "git_blob_sha1": "28e2fb53a076cd52b455fbb5201656e7e234ed5e",
+      "tree_sha": "28e2fb53a076cd52b455fbb5201656e7e234ed5e",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine8.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine8.ectt",
+      "bytes": 17231,
+      "sha256": "4e4b13e4476dded680af2e607c175334ae0f98529e6c4eb51a77f24cee3d99b6",
+      "git_blob_sha1": "066aa20fce4a01097dc12350fb3fa817334b547e",
+      "tree_sha": "066aa20fce4a01097dc12350fb3fa817334b547e",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/Udine/Udine9.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/Udine/Udine9.ectt",
+      "bytes": 17295,
+      "sha256": "f29fe51e9a65acd82a678d1097bb61fe9c57b88684b5110af4539d9bc0b94f78",
+      "git_blob_sha1": "0119209ed5939d1f3504cda61f07247995d3f2fb",
+      "tree_sha": "0119209ed5939d1f3504cda61f07247995d3f2fb",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp01.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp01.ectt",
+      "bytes": 2033,
+      "sha256": "fb5101c01bf3d2b0de3ac634cab9c087bd23f43f39f0c543aea94840ba144868",
+      "git_blob_sha1": "7e637e0daefe54eee385a99d5a11ca567a70fecb",
+      "tree_sha": "7e637e0daefe54eee385a99d5a11ca567a70fecb",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp02.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp02.ectt",
+      "bytes": 11467,
+      "sha256": "cf717eeb4d9b1954684f6710a8c1d32ba75f0f1e9ee161e779222464ee359607",
+      "git_blob_sha1": "6b2b6b09b44fdc3b38510cef6df5ec054da693e8",
+      "tree_sha": "6b2b6b09b44fdc3b38510cef6df5ec054da693e8",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp03.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp03.ectt",
+      "bytes": 12123,
+      "sha256": "77fe1ab4795865ef392a9898f1c265fd9885ad4370072f789b4050182f2df9ce",
+      "git_blob_sha1": "e1573325c5b7a0f597db70b91bd0047c9dc6ec8a",
+      "tree_sha": "e1573325c5b7a0f597db70b91bd0047c9dc6ec8a",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp04.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp04.ectt",
+      "bytes": 9570,
+      "sha256": "50352e543a840b2a13016f3c7bd94744edc9f54e1ed524ee3a96fc48abb29e12",
+      "git_blob_sha1": "d5a9f9ead532986ef72205cd92ddc62f75c00cd5",
+      "tree_sha": "d5a9f9ead532986ef72205cd92ddc62f75c00cd5",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp05.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp05.ectt",
+      "bytes": 19667,
+      "sha256": "85de4e8e3e52c210e1163f7d66c8fdc22dc6106120c2835e1f3b218f0262b0eb",
+      "git_blob_sha1": "6e7c1914a36ccd7b692e3b4feb45fcbe01ddd75b",
+      "tree_sha": "6e7c1914a36ccd7b692e3b4feb45fcbe01ddd75b",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp06.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp06.ectt",
+      "bytes": 14026,
+      "sha256": "24c27d620c3c2516cf1bdcda6811bd88822ba110b23fb120f59761b5a6e74ce8",
+      "git_blob_sha1": "9884aa42c9bfb27b441e792fba70872b18f24fc3",
+      "tree_sha": "9884aa42c9bfb27b441e792fba70872b18f24fc3",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp07.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp07.ectt",
+      "bytes": 15850,
+      "sha256": "5d18ef1fede21c259c811d621e972b53ca00aa069b0428b7334dc92b7e8f8894",
+      "git_blob_sha1": "7520e4cf3332af5e1f02995d1c40603d01eee0c3",
+      "tree_sha": "7520e4cf3332af5e1f02995d1c40603d01eee0c3",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp08.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp08.ectt",
+      "bytes": 10895,
+      "sha256": "d98cb634831b0e6ea5e1f3ad1c3c23376822002d60dfbefff4c8d63b1456372f",
+      "git_blob_sha1": "bc51916e92ea6458160e65b8219d0e629d45f1d8",
+      "tree_sha": "bc51916e92ea6458160e65b8219d0e629d45f1d8",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp09.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp09.ectt",
+      "bytes": 9963,
+      "sha256": "d8c82ae2b2fb88b9832f070ede9c69c07ddeaec93e861a1cc50e1c20cf32ff00",
+      "git_blob_sha1": "9900af9c9a7b62d4d5d4c41b26fcf7853231ba23",
+      "tree_sha": "9900af9c9a7b62d4d5d4c41b26fcf7853231ba23",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp10.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp10.ectt",
+      "bytes": 15035,
+      "sha256": "214f05651960c72925a9aa706faa40aadaeba6fc6f5cfeca6779d258deec0041",
+      "git_blob_sha1": "5eef6b738fa0336dc027a94688ac6bca0a0fa1b7",
+      "tree_sha": "5eef6b738fa0336dc027a94688ac6bca0a0fa1b7",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp12.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp12.ectt",
+      "bytes": 31486,
+      "sha256": "57d0344ac116ab256701496045e696954c1cf161f020e02035369b8959b9c67a",
+      "git_blob_sha1": "6a2f7de79918cc4f993fc27aa9409560c1972bc2",
+      "tree_sha": "6a2f7de79918cc4f993fc27aa9409560c1972bc2",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp13.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp13.ectt",
+      "bytes": 10016,
+      "sha256": "02d4db89f312690707dc6b76ed867f321a84990d9b344349a641e199f2d8088a",
+      "git_blob_sha1": "368dd85c48fe0a2f52d6348060a05c6b58f8e94d",
+      "tree_sha": "368dd85c48fe0a2f52d6348060a05c6b58f8e94d",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp14.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp14.ectt",
+      "bytes": 10301,
+      "sha256": "473e7e8a55e99fa32814b73d9f59037230653815931dd5db4bc0baaac6291598",
+      "git_blob_sha1": "24ef450407b59899d7dbdb63c114af23cd41cf91",
+      "tree_sha": "24ef450407b59899d7dbdb63c114af23cd41cf91",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp16.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp16.ectt",
+      "bytes": 12191,
+      "sha256": "b7226be0fd86a7a1801b8bd4a5f3c05e07e16a3a00740b31a3590ea9739c41ad",
+      "git_blob_sha1": "336753f36f6d05f21975bc5369653da3cb2b17c8",
+      "tree_sha": "336753f36f6d05f21975bc5369653da3cb2b17c8",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp17.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp17.ectt",
+      "bytes": 11770,
+      "sha256": "233ec542114116723e8fefc96ad0ed82562472303e16055cf0263ce1603a7074",
+      "git_blob_sha1": "71350728f69d006fd307f1ee76297d4fa2055574",
+      "tree_sha": "71350728f69d006fd307f1ee76297d4fa2055574",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp18.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp18.ectt",
+      "bytes": 18419,
+      "sha256": "388ab04a20cced6ccaf6ef4cd1ed29c2149e5d3247da15d213af346b60b6755f",
+      "git_blob_sha1": "0a1a341b793689bf5d83e2bb5464ea8af413a36a",
+      "tree_sha": "0a1a341b793689bf5d83e2bb5464ea8af413a36a",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp19.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp19.ectt",
+      "bytes": 9637,
+      "sha256": "298497da23ae206dfe5ad6ba9590c89683caedcba8893676339cb0f1b0b0c1cf",
+      "git_blob_sha1": "9661bda109272c495a210466a1da94184b4c71b3",
+      "tree_sha": "9661bda109272c495a210466a1da94184b4c71b3",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp20.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp20.ectt",
+      "bytes": 14754,
+      "sha256": "3b84c801ddfe5d608649a061c2c8e2f81f5f9a58bd7db6bb87ec3f2292abd5be",
+      "git_blob_sha1": "b34594164c5dac30e283cd947b39a6129c5ee3ec",
+      "tree_sha": "b34594164c5dac30e283cd947b39a6129c5ee3ec",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/comp/comp21.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/comp/comp21.ectt",
+      "bytes": 10883,
+      "sha256": "c20e56f4c9bff7c735f31ffb23dc516851594e7a99365d0628d330cbaaf28e8b",
+      "git_blob_sha1": "50b2b882253b00a0ed8480b8a84c1dfcd8501c15",
+      "tree_sha": "50b2b882253b00a0ed8480b8a84c1dfcd8501c15",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/test/test1.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/test/test1.ectt",
+      "bytes": 3639,
+      "sha256": "8cef99c6c9a3db02954976236b3b03b987a75b8491c225a93f72ae665db621ac",
+      "git_blob_sha1": "b85e6af99338d9b0c00c3f7090eb433f7c87ade8",
+      "tree_sha": "b85e6af99338d9b0c00c3f7090eb433f7c87ade8",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/test/test2.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/test/test2.ectt",
+      "bytes": 5959,
+      "sha256": "2e9bec89fdc2a1333a00bfec9ce52ac87847ea8551d656b69f8d7fa5ab5a0692",
+      "git_blob_sha1": "8f1464d286943bac65e43fc56184a23053d2159f",
+      "tree_sha": "8f1464d286943bac65e43fc56184a23053d2159f",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/test/test3.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/test/test3.ectt",
+      "bytes": 8462,
+      "sha256": "6f7fd38fa86f97351f2e920755d19d24c3e3c60e5af993affe6cbb9fd8c2a3c0",
+      "git_blob_sha1": "70e3c012113e7424c8af1e066f9946b107bfe7b9",
+      "tree_sha": "70e3c012113e7424c8af1e066f9946b107bfe7b9",
+      "blob_verified": true,
+      "size_verified": true
+    },
+    {
+      "path": "instances/test/test4.ectt",
+      "url": "https://raw.githubusercontent.com/iolab-uniud/cb-ctt/9cb3eb63040241fd1954ba49abcaba64461702f6/instances/test/test4.ectt",
+      "bytes": 8886,
+      "sha256": "b634036eecc1c88b0150c7a5bf4555a696e2aa43ce392452903edf023d321d19",
+      "git_blob_sha1": "54829f4c3ecd91f50bdc8ff1cb8d1e35f79c9994",
+      "tree_sha": "54829f4c3ecd91f50bdc8ff1cb8d1e35f79c9994",
+      "blob_verified": true,
+      "size_verified": true
+    }
+  ]
+}

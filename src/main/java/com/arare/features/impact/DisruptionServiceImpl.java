@@ -16,6 +16,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 
@@ -80,8 +81,18 @@ public class DisruptionServiceImpl implements DisruptionService {
     @Override
     @Transactional
     public SolveJobResponse applyDisruption(Long scheduleId, DisruptionRequest request) {
+        return applyDisruption(scheduleId, request, RepairScope.IMPACTED, null);
+    }
+
+    @Override
+    @Transactional
+    public SolveJobResponse applyDisruption(
+            Long scheduleId, DisruptionRequest request, RepairScope repairScope, Integer solvingTimeSeconds) {
         validateSchedule(scheduleId);
         validateRequest(request);
+        if (solvingTimeSeconds != null && (solvingTimeSeconds < 30 || solvingTimeSeconds > 18000)) {
+            throw new IllegalArgumentException("solvingTimeSeconds must be between 30 and 18000");
+        }
 
         /**
          * A cancelled session is removed from the timetable directly — the
@@ -96,19 +107,34 @@ public class DisruptionServiceImpl implements DisruptionService {
         List<ClassSession> sessions = sessionRepo.findByScheduleId(scheduleId);
 
         DependencyGraph graph = graphBuilder.build(sessions);
-        Set<Long> impactedIds = impactAnalyzer.analyze(request, graph, sessions);
+        Set<Long> closure = impactAnalyzer.analyze(request, graph, sessions);
+        RepairScope effectiveScope = repairScope != null ? repairScope : RepairScope.IMPACTED;
+
+        Set<Long> reSolveIds = new LinkedHashSet<>(closure);
+        if (!reSolveIds.isEmpty() && effectiveScope == RepairScope.FULL) {
+            /**
+             * Escalate beyond the component closure: every session becomes a
+             * planning variable while the same disruption facts stay enforced.
+             * A no-impact disruption still short-circuits to a no-op below.
+             */
+            sessions.forEach(session -> reSolveIds.add(session.getId()));
+        }
 
         String entityName = resolveEntityName(request, sessions);
-        log.info("Applying disruption to schedule {}: type={}, affected={}, re-solving {} sessions",
-                scheduleId, request.type(), entityName, impactedIds.size());
+        log.info("Applying disruption to schedule {}: type={}, affected={}, scope={}, closure={}, re-solving={} sessions",
+                scheduleId, request.type(), entityName, effectiveScope, closure.size(), reSolveIds.size());
 
-        if (impactedIds.isEmpty()) {
+        if (reSolveIds.isEmpty()) {
             log.info("No sessions impacted by disruption — no re-solve needed");
             return solveJobService.completedNoop(scheduleId);
         }
 
         solveJobService.ensureNoActiveJobForSchedule(scheduleId);
-        return solveJobService.submitPartialResolve(scheduleId, new ArrayList<>(impactedIds), buildFacts(request));
+        return solveJobService.submitPartialResolve(
+                scheduleId,
+                new ArrayList<>(reSolveIds),
+                buildFacts(request),
+                solvingTimeSeconds);
     }
 
     /**

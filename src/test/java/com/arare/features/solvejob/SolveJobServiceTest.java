@@ -148,6 +148,30 @@ class SolveJobServiceTest {
     }
 
     @Test
+    void submitPartialResolve_persistsExplicitSolvingBudget() {
+        SolveJob saved = SolveJob.builder()
+            .jobType(SolveJobType.PARTIAL_RESOLVE)
+            .scheduleId(5L)
+            .status(SolveJobStatus.QUEUED)
+            .build();
+        saved.setId(12L);
+        when(jobRepo.save(any(SolveJob.class))).thenReturn(saved);
+
+        try (MockedStatic<org.springframework.transaction.support.TransactionSynchronizationManager> mocked =
+                 mockStatic(org.springframework.transaction.support.TransactionSynchronizationManager.class)) {
+            mocked.when(org.springframework.transaction.support.TransactionSynchronizationManager::isActualTransactionActive)
+                .thenReturn(false);
+
+            service.submitPartialResolve(5L, List.of(11L), List.of(), 120);
+
+            ArgumentCaptor<SolveJob> captor = ArgumentCaptor.forClass(SolveJob.class);
+            verify(jobRepo).save(captor.capture());
+            assertEquals(120, captor.getValue().getSolvingTimeSeconds());
+            assertEquals(null, captor.getValue().getDisruptionFactsCsv());
+        }
+    }
+
+    @Test
     void completedNoop_returnsSyntheticSucceededResponseWithoutJobRow() {
         SolveJobResponse response = service.completedNoop(5L);
 

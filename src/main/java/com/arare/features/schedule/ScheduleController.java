@@ -4,6 +4,7 @@ import com.arare.features.classsession.ClassSessionResponse;
 import com.arare.features.impact.DisruptionRequest;
 import com.arare.features.impact.DisruptionResponse;
 import com.arare.features.impact.DisruptionService;
+import com.arare.features.impact.RepairScope;
 import com.arare.features.solver.ScoreExplanationResponse;
 import com.arare.features.solvejob.SolveJobResponse;
 import jakarta.validation.Valid;
@@ -104,9 +105,11 @@ public class ScheduleController {
     @PostMapping("/{id}/disruption/apply")
     public ResponseEntity<SolveJobResponse> applyDisruption(
             @PathVariable Long id,
-            @Valid @RequestBody DisruptionRequest request) {
+            @Valid @RequestBody DisruptionRequest request,
+            @RequestParam(defaultValue = "IMPACTED") RepairScope scope,
+            @RequestParam(required = false) Integer solvingTimeSeconds) {
         return ResponseEntity.status(HttpStatus.ACCEPTED)
-            .body(disruptionService.applyDisruption(id, request));
+            .body(disruptionService.applyDisruption(id, request, scope, solvingTimeSeconds));
     }
 
     @GetMapping("/{id}/export/csv")

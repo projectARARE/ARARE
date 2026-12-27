@@ -66,10 +66,23 @@ public class SolveJobService {
      */
     public SolveJobResponse submitPartialResolve(
             Long scheduleId, List<Long> impactedSessionIds, List<DisruptionConstraintFact> disruptionFacts) {
+        return submitPartialResolve(scheduleId, impactedSessionIds, disruptionFacts, null);
+    }
+
+    /**
+     * Creates a PARTIAL_RESOLVE job with an optional solver budget. A null
+     * budget falls back to the runner's deployed default (30 seconds).
+     */
+    public SolveJobResponse submitPartialResolve(
+            Long scheduleId,
+            List<Long> impactedSessionIds,
+            List<DisruptionConstraintFact> disruptionFacts,
+            Integer solvingTimeSeconds) {
         SolveJob job = SolveJob.builder()
             .jobType(SolveJobType.PARTIAL_RESOLVE)
             .scheduleId(scheduleId)
             .status(SolveJobStatus.QUEUED)
+            .solvingTimeSeconds(solvingTimeSeconds)
             .impactedSessionIdsCsv(join(impactedSessionIds))
             .disruptionFactsCsv(DisruptionConstraintFact.encode(disruptionFacts))
             .build();
